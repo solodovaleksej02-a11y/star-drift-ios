@@ -1,0 +1,10 @@
+{
+  "appId": "com.newlex.stardrift",
+  "appName": "Звёздный дрейф",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile"
+  }
+}
